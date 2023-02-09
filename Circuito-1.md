@@ -13,6 +13,18 @@ El método con el que se analizará el circuito es el método de mallas. Se toma
 
 Por la ley de Kirchhoff de voltaje, sabemos que la sumatoria de los voltajes en cada malla debe ser igual a 0. Planteamos las ecuaciones de las mallas de la siguiente forma:
 
+```math
+-25V + (i1) * (1k \Omega ) + (3k \Omega ) * (i1 - i2) + (5.1k \Omega ) * (i1) = 0
+```
+```math
+(9.1k \Omega ) * (i1) - (3k \Omega ) * (i2) = 25V
+```
+<br>
+
+```math
+(2k \Omega ) * (i2) + (3.9k \Omega ) * (i2) + (6.2k \Omega ) * (i2) + (3k \Omega ) * (i2 - i1) = 0
+```
+
 ![image](https://user-images.githubusercontent.com/78276253/217696729-88b2c93e-860f-44f2-afa0-5e1c4a9d591a.png)
 
 En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con matrices:

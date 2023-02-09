@@ -47,11 +47,13 @@ Los voltajes, corrientes y resistencias de cada elemento resistor se puede obser
 
 Para el cálculo de las potencias de los elementos resistores se multiplicó la resistencia por la corriente al cuadrado, esto para cada uno.
 
-![image](https://user-images.githubusercontent.com/78276253/217701941-b7367d9d-c5fd-4c0b-b498-1064a82a9116.png)
+![image](https://user-images.githubusercontent.com/78276253/217710419-fa9e4b05-c7a3-42ee-861d-6d959084cc49.png)
 
 Para la potencia de la fuente se multiplica el voltaje por la corriente, de la siguiente forma:
 
 ![image](https://user-images.githubusercontent.com/78276253/217702003-a82ef1f3-5447-4889-8767-f90f96478bfc.png)
+
+De esta forma podemos ver que se cumple la ley de la conservación de la energía, ya que la sumatoria de las potencias de cada elemento resistor es la misma que la potencia dada por la fuente.
 
 <br>
 
@@ -93,3 +95,9 @@ Finalmente, reducimos esta resistencia con R1 y R5. Estas tres resistencias est�
 
 ![image](https://user-images.githubusercontent.com/78276253/217704511-2bd221c2-9fe8-4ec8-9dd0-274fd9f419a8.png)
 
+<br>
+
+# Parte 2, Resultados Simulados
+El siguiente es el circuito modelado en el simulador Proteus, con el cual se harán las mediciones de voltaje, corriente y potencia:
+
+![image](https://user-images.githubusercontent.com/78276253/217706572-67c5fffc-5cb1-47da-ac06-2925fbc85691.png)

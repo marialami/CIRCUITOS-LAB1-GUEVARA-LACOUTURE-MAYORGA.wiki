@@ -75,13 +75,30 @@ En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con 
 
 Al resolver, los valores de las corrientes son los siguientes:
 
-i1 = 2.94 mA, i2 = 0.584mA
+```math
+i1 = 2.9amA
+```
+```math
+i2 = 0.584mA
+```
 
 Una vez tenemos las corrientes podemos encontrar los voltajes para cada resistencia. Usando la ley de Ohm, sabemos que el voltaje sería el valor de la resistencia por el valor de la corriente en cada elemento. Para las resistencias R1 y R5 utilizamos la corriente i1, la respectiva para la malla 1. Para R2, R4 y R6 utilizamos la corriente i2, respectiva a la malla 2. En el caso de R3, la corriente a usar sería i1-i2, la cual podemos llamar i3 y nos da un valor de 2.356mA.
 
+Para calcular los voltajes de cada elemento usamos la siguiente fórmula:
+```math
+V = IR
+```
 De esta forma, los voltajes para los elementos de la malla 1 son los siguientes:
 
-![image](https://user-images.githubusercontent.com/78276253/217699092-5ed23a44-7a7c-4dc5-abcd-26bb3a77bb69.png)
+```math
+V1 = (1k \Omega ) * (2.94mA) = 2.94V
+```
+```math
+V3 = (3k \Omega ) * (2.356mA) = 7.068V
+```
+```math
+V5 = (5.1k \Omega ) * (2.94mA) = 14.994V
+```
 
 Verirficamos los voltajes de la siguiente forma:
 

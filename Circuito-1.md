@@ -60,6 +60,7 @@ En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con 
       </table>
     </td>
     <td>
+<p> = </p>
       <table>
         <tr>
           <td>25</td>
@@ -71,12 +72,6 @@ En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con 
     </td>
   </tr>
 </table>
-
-![image](https://user-images.githubusercontent.com/78276253/217696729-88b2c93e-860f-44f2-afa0-5e1c4a9d591a.png)
-
-En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con matrices:
-
-![image](https://user-images.githubusercontent.com/78276253/217696771-a37777c0-a8c6-4a2e-b1af-001a01ad9774.png)
 
 Al resolver, los valores de las corrientes son los siguientes:
 

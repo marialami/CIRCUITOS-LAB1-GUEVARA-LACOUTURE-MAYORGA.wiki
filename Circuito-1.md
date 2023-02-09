@@ -106,7 +106,18 @@ Verirficamos los voltajes de la siguiente forma:
 
 Realizamos las mismas operaciones para los resistores de la malla 2:
 
-![image](https://user-images.githubusercontent.com/78276253/217699831-40ea2e92-9cc9-4013-9e95-207f957c9e0d.png)
+```math
+V2 = (2k \Omega ) * (0.584mA) = 1.168V
+```
+```math
+V3 = (3k \Omega ) * (-2.356mA) = -7.068V
+```
+```math
+V4 = (3.9k \Omega ) * (0.584mA) = 2.278V
+```
+```math
+V6 = (6.2k \Omega ) * (0.584mA) = 3.62V
+```
 
 Los voltajes, corrientes y resistencias de cada elemento resistor se puede observar en la siguiente tabla:
 

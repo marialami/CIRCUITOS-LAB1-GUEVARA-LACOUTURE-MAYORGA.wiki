@@ -118,7 +118,27 @@ Los voltajes, corrientes y resistencias de cada elemento resistor se puede obser
 
 Para el cálculo de las potencias de los elementos resistores se multiplicó la resistencia por la corriente al cuadrado, esto para cada uno.
 
-![image](https://user-images.githubusercontent.com/78276253/217710419-fa9e4b05-c7a3-42ee-861d-6d959084cc49.png)
+```math
+P = I^{2} * R
+```
+```math
+P1 = (2.94mA)^{2} * 1k \Omega
+```
+```math
+P2 = I^{2} * R
+```
+```math
+P3 = I^{2} * R
+```
+```math
+P4 = I^{2} * R
+```
+```math
+P5 = I^{2} * R
+```
+```math
+P6 = I^{2} * R
+```
 
 Para la potencia de la fuente se multiplica el voltaje por la corriente, de la siguiente forma:
 

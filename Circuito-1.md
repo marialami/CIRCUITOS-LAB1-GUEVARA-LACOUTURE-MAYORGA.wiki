@@ -118,10 +118,12 @@ V4 = (3.9k \Omega ) * (0.584mA) = 2.278V
 ```math
 V6 = (6.2k \Omega ) * (0.584mA) = 3.62V
 ```
-
-Los voltajes, corrientes y resistencias de cada elemento resistor se puede observar en la siguiente tabla:
-
-![image](https://user-images.githubusercontent.com/78276253/217700663-50413c70-d046-49e2-a6a8-3443bf46ec15.png)
+```math
+Vs = V2 + V3 + V4 + V6 = 0
+```
+```math
+1.168V - 7.068V + 2.278V + 3.62 ≈ 0V
+```
 
 <br>
 
@@ -133,22 +135,22 @@ Para el cálculo de las potencias de los elementos resistores se multiplicó la 
 P = I^{2} * R
 ```
 ```math
-P1 = (2.94mA)^{2} * 1k \Omega
+P1 = (2.94mA)^{2} * 1k \Omega = 8.64mW
 ```
 ```math
-P2 = I^{2} * R
+P2 = (0.584mA)^{2} * 2k \Omega = 0.682mW
 ```
 ```math
-P3 = I^{2} * R
+P3 = (2.356mA)^{2} * 3k \Omega = 16.65mW
 ```
 ```math
-P4 = I^{2} * R
+P4 = (0.584mA)^{2} * 3.9k \Omega = 1.33mW
 ```
 ```math
-P5 = I^{2} * R
+P5 = (2.94mA)^{2} * 5.1k \Omega = 44.08mW
 ```
 ```math
-P6 = I^{2} * R
+P6 = (0.584mA)^{2} * 6.2k \Omega = 2.11mW
 ```
 
 Para la potencia de la fuente se multiplica el voltaje por la corriente, de la siguiente forma:

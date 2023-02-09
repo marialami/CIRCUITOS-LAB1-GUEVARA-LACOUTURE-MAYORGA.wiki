@@ -20,6 +20,13 @@ Para cacular la potencia suministrada por la fuente de tensión se sumaron todas
 ## Cálculo de de la resistencia total del circuito
 Finalmente se aplico la ecuación R = V^2/P con el fin de calcular la resistenacia total del circuito.<br>
 ![image](https://user-images.githubusercontent.com/78441763/217702985-b8fea8f2-c006-4723-b444-de7b3edba457.png)<br>
+# Simulación en proteus
+## Corrientes y voltajes para cada uno de los elementos resistivos
+**Voltajes de elementos resistivos**<br>
+Como se puede ver en la siguiente imágen los voltajes de cada uno de los elemntos resistivo corresponden a los voltajes calculados anteriormente<br>
+![image](https://user-images.githubusercontent.com/78441763/217703458-18b4f20c-b077-4891-a8dc-2337e337b8f1.png)
+
+
 
 
 

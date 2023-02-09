@@ -101,3 +101,51 @@ Finalmente, reducimos esta resistencia con R1 y R5. Estas tres resistencias est√
 El siguiente es el circuito modelado en el simulador Proteus, con el cual se har√°n las mediciones de voltaje, corriente y potencia:
 
 ![image](https://user-images.githubusercontent.com/78276253/217706572-67c5fffc-5cb1-47da-ac06-2925fbc85691.png)
+
+Para el resistor 1 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217710943-943b4147-5fc4-42c0-9614-db6444ffdb28.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217710766-690b9e2d-866c-47a2-9bab-6e7e2d0b84f1.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712150-8f97a924-d371-48a8-93fe-011cb37a2a14.png)
+
+
+Para el resistor 2 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217711027-4ecce292-fc73-4c2d-9cf7-a88c21d849a5.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217711543-953ddc1f-6096-4b85-aea0-e6e1101760a4.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712354-e08877ea-5320-46ae-8767-77c0303b901d.png)
+
+
+Para el resistor 3 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217711122-3cc3773f-f6d3-4c5a-9a43-c0e3622866a0.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217711632-e7a86180-85e1-401c-9a7d-2c8c34956daf.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712442-dd1d6fcd-5945-4dc2-b8fe-5c7d179e0f8a.png)
+
+
+Para el resistor 4 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217711196-03d960f3-ae23-46ec-94c0-691a25129065.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217711750-bff4cab5-5799-4856-b781-2364b8eb454d.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712566-e0c16fb2-aa0f-4d21-806e-b095b89a2413.png)
+
+
+Para el resistor 5 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217711361-a9a86819-a457-45a9-84d7-c37c16b9ad37.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217711977-0eebf05e-cf1f-4f61-8e2a-19cddaf75d9f.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712726-bad98421-67af-4fd6-8e42-d621eb1bd002.png)
+
+
+Para el resistor 6 se encuentran las siguientes medidas de voltaje, corriente y potencia:
+![image](https://user-images.githubusercontent.com/78276253/217711453-ac7ac9cf-cf7b-44a0-84c6-02404162938e.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217711885-85e81060-c721-4514-a226-383c0e0aa8fb.png)
+
+![image](https://user-images.githubusercontent.com/78276253/217712985-42d86863-b653-45cb-a684-847826cef445.png)
+

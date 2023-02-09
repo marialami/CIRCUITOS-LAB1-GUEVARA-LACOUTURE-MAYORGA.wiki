@@ -102,7 +102,12 @@ V5 = (5.1k \Omega ) * (2.94mA) = 14.994V
 
 Verirficamos los voltajes de la siguiente forma:
 
-![image](https://user-images.githubusercontent.com/78276253/217699180-4aa6c0bb-8515-4e95-b3cc-20a28a848ec7.png)
+```math
+Vs = V1 + V3 + V5 = 25V
+```
+```math
+2.94V + 7.068V + 14.994V ≈ 25V
+```
 
 Realizamos las mismas operaciones para los resistores de la malla 2:
 

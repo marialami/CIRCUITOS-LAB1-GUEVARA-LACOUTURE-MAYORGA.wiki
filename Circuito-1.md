@@ -160,15 +160,47 @@ P6 = (0.584mA)^{2} * 6.2k \Omega = 2.11mW
 
 Para la potencia de la fuente se multiplica el voltaje por la corriente, de la siguiente forma:
 
-![image](https://user-images.githubusercontent.com/78276253/217702003-a82ef1f3-5447-4889-8767-f90f96478bfc.png)
+```math
+Pv = VI = (25V) * (2.94mA) = 73.5 mW
+```
 
 De esta forma podemos ver que se cumple la ley de la conservación de la energía, ya que la sumatoria de las potencias de cada elemento resistor es la misma que la potencia dada por la fuente.
+
+```math
+8.64mW + 0.682mW + 16.65mW + 1.33mW + 44.08mW + 2.11mW = 73.492mW ≈ 73.5mW
+```
 
 <br>
 
 ### Valores nominales de los resistores
 
 En el circuito tenemos seis resistencias con distintos valores. Cada una tiene una tolerancia del 5% y son de 1/4W. 
+
+Los valores nominales para cada resistencia son los siguientes:
+
+```math
+R1 = 1k \Omega
+```
+
+```math
+R2 = 2k \Omega
+```
+
+```math
+R3 = 3k \Omega
+```
+
+```math
+R4 = 3.9k \Omega
+```
+
+```math
+R5 = 5.1k \Omega
+```
+
+```math
+R6 = 6.2k \Omega
+```
 
 Teniendo en cuenta el código de colores para las resistencias, cada una tendría las siguientes bandas de colores:
 
@@ -192,15 +224,28 @@ R6: Azul, rojo, rojo, dorado
 
 Para encontrar la resistencia total del circuito, debemos reducir las resistencias hasta que quede una sola. Empezamos reduciendo las resistencias R2, R4 y R6, las cuales están en serie.
 
-Al estar en serie, la resistencia equivalente se calcula sumando los valores de cada resistencia. En este caso sería 2k + 3.9k + 6.2k = 12.1k ohms
+Al estar en serie, la resistencia equivalente se calcula sumando los valores de cada resistencia. En este caso sería 
+
+```math
+2k \Omega + 3.9k \Omega + 6.2k \Omega = 12.1k \Omega
+```
 
 ![image](https://user-images.githubusercontent.com/78276253/217704030-4218d00b-c431-4dec-8e5c-c62caed49ed4.png)
 
-Luego, reducimos esta resistencia con R3. Estas están en paralelo y la resistencia equivalente se calcula de la siguiente forma: 1/R = 1/12.1k + 1/3k lo que nos da un valor de la resistencia equivalente de 2404 ohms.
+Luego, reducimos esta resistencia con R3. Estas están en paralelo y la resistencia equivalente se calcula de la siguiente forma: 
+
+```math
+1/R = 1/12.1k \Omega + 1/3k \Omega = 2404 \Omega
+```
+Lo que nos da un valor de la resistencia equivalente a 2404 ohms. Además, este valor sería la resistencia equivalente de los resistores en paralelo de nuestro circuito (R3 y R4).
 
 ![image](https://user-images.githubusercontent.com/78276253/217704218-5bde85be-5ade-4bbb-8750-dc1e0b1e6dc6.png)
 
-Finalmente, reducimos esta resistencia con R1 y R5. Estas tres resistencias están en serie por lo que sumamos sus valores para encontrar la resistencia equivalente, 2404 + 1k + 5.1k = 8504 ohms
+Finalmente, reducimos esta resistencia con R1 y R5. Estas tres resistencias están en serie por lo que sumamos sus valores para encontrar la resistencia equivalente: 
+
+```math
+2404 \Omega + 1k \Omega + 5.1k \Omega = 8504 \Omega
+```
 
 ![image](https://user-images.githubusercontent.com/78276253/217704511-2bd221c2-9fe8-4ec8-9dd0-274fd9f419a8.png)
 
@@ -210,6 +255,12 @@ Finalmente, reducimos esta resistencia con R1 y R5. Estas tres resistencias est�
 El siguiente es el circuito modelado en el simulador Proteus, con el cual se harán las mediciones de voltaje, corriente y potencia:
 
 ![image](https://user-images.githubusercontent.com/78276253/217706572-67c5fffc-5cb1-47da-ac06-2925fbc85691.png)
+
+Para calcular el voltaje de los resistores, conectamos un voltímetro a cada extremo de cada resistor, ya que sabemos que el voltaje es la diferencia de potencial en un elemento. Cabe resaltar que es importante tener en cuenta los signos de cada extremos de la resistencia.
+
+Para calcular la corriente, conectamos un amperímetro en serie con el resistor. Abrimos el circuito y usamos el amperímetro para cerrarlo nuevamente.
+
+Para calcular la potencia utilizamos un potenciómetro, en el cual la forma de conectar es una mezcla entre la conexión del voltímetro y del amperímetro. Dos de las patas se conectan en serie con la resistencia, así como con el amperímetro. Las otras dos se conectan a ambos extremos del resistor, como con el voltímetro. La pata que está a la derecha del potenciómetro no se utiliza.
 
 Para el resistor 1 se encuentran las siguientes medidas de voltaje, corriente y potencia:
 ![image](https://user-images.githubusercontent.com/78276253/217710943-943b4147-5fc4-42c0-9614-db6444ffdb28.png)

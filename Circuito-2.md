@@ -4,13 +4,121 @@
 El método con el que se analizará el circuito es el método de mallas. Se toman las mallas de la siguiente forma: <br>
 ![image](https://user-images.githubusercontent.com/78441763/217697634-4a882bd8-122b-4533-a341-67e7022bad02.png) <br>
 Por la ley de Kirchhoff de voltaje, sabemos que la sumatoria de los voltajes en cada malla debe ser igual a 0. Planteamos las ecuaciones de las mallas de la siguiente forma: <br>
-![image](https://user-images.githubusercontent.com/78441763/217697865-88e2d812-044c-482f-a531-ffddc3ea2c05.png)<br>
+
+Malla 1:
+
+```math
+-25V + (1k \Omega ) * (i1) + (3k \Omega ) * (i1 - i2) + (5.1k \Omega ) * (i1 - i3) = 0
+```
+```math
+(1k \Omega ) * (i1) + (3k \Omega ) * (i1) - (3k \Omega ) * (i2) + (5.1k \Omega ) * (i1) - (5.1k \Omega ) * (i3) = 25V
+```
+```math
+(9.1k \Omega ) * (i1) - (3k \Omega ) * (i2) - (5.1k \Omega ) * (i3) = 25V
+```
+<br>
+
+Malla 2:
+
+```math
+(2k \Omega ) * (i2) + (3.9k \Omega ) * (i2) + (6.2k \Omega ) * (i2 - i3) + (3k \Omega ) * (i2 - i1) = 0
+```
+```math
+(2k \Omega ) * (i2) + (3.9k \Omega ) * (i2) + (6.2k \Omega ) * (i2) - (6.2k \Omega ) * (i3) + (3k \Omega ) * (i2) - (3k \Omega ) * (i1) = 0
+```
+```math
+- (3k \Omega ) * (i1) + (15.1k \Omega) * (i2) - (6.2k \Omega ) * (i3) = 0
+```
+<br>
+
+Malla 3:
+
+```math
+(6.8k \Omega ) * (i3) + (5.1k \Omega ) * (i3 - i1) + (6.2k \Omega ) * (i3 - i2) + (9.1k \Omega ) * (i3) + (8.2k \Omega) * (i3)= 0
+```
+```math
+(6.8k \Omega ) * (i3) + (5.1k \Omega ) * (i3) - (5.1k \Omega ) * (i1) + (6.2k \Omega ) * (i3) - (6.2k \Omega ) * (i2) + (9.1k \Omega ) * (i3) + (8.2k \Omega) * (i3)= 0
+```
+```math
+- (5.1k \Omega ) * (i1) - (6.2k \Omega ) * (i2) + (35.4k \Omega) * (i3) = 0
+```
+
 En las que nos quedan como incógnitas i1, i2, i3. Para encontrarlas resolvemos con matrices:
-![image](https://user-images.githubusercontent.com/78441763/217699187-cbd4dc16-ba18-47ce-b16d-fc48c50caec6.png)<br>
+<table>
+  <tr>
+    <td>
+      <table>
+        <tr>
+          <td>9100</td>
+          <td>-3000</td>
+          <td>-5100</td>
+        </tr>
+        <tr>
+          <td>-3000</td>
+          <td>15100</td>
+          <td>-6200</td>
+        </tr>
+        <tr>
+          <td>-5100</td>
+          <td>-6200</td>
+          <td>35400</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+      <table>
+        <tr>
+          <td>i1</td>
+        </tr>
+        <tr>
+          <td>i2</td>
+        </tr>
+        <tr>
+          <td>i3</td>
+        </tr>
+      </table>
+    </td>
+    <td>
+<p> = </p>
+      <table>
+        <tr>
+          <td>25</td>
+        </tr>
+        <tr>
+          <td>0</td>
+        </tr>
+        <tr>
+          <td>0</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
 Dando como resultado para las incognitas:<br>
-![image](https://user-images.githubusercontent.com/78441763/217699358-85d10e86-91df-480b-ba43-5af1755e0715.png)<br>
-Sabiendo las correntes, calculamos los voltajes gracias a la ley de ohm, como se puede ver en la siguiente imágen:<br>
-![image](https://user-images.githubusercontent.com/78441763/217699564-4ccebfee-f55a-47c6-9cc5-987166b56c1c.png)
+```math
+i1 = 3.432mA
+```
+```math
+i2 = 9.535mA
+```
+```math
+i3 = 6.615mA
+```
+
+Sabiendo las corrientes, calculamos los voltajes gracias a la ley de ohm, por medio de la fórmula:<br>
+```math
+V = IR
+```
+Los voltajes quedarían de la siguiente manera:
+
+Malla 1:
+```math
+V1 = (3.432mA) * (1k \Omega) = 3.432V
+```
+```math
+V1 = (3.432mA) * (1k \Omega) = 3.432V
+```
 ## Cálculo de potencias por elementos resistivos
 Una vez sabiendo puedimos calcular las potencias de la siguiente manera:<br>
 ![image](https://user-images.githubusercontent.com/78441763/217700004-375dc278-ab57-4fad-8211-1af3c121d04b.png)<br>

@@ -76,7 +76,7 @@ En las que nos quedan como incógnitas i1, i2. Para encontrarlas resolvemos con 
 Al resolver, los valores de las corrientes son los siguientes:
 
 ```math
-i1 = 2.9amA
+i1 = 2.9mA
 ```
 ```math
 i2 = 0.584mA

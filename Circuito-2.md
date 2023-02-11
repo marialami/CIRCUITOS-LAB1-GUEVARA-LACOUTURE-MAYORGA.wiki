@@ -117,8 +117,43 @@ Malla 1:
 V1 = (3.432mA) * (1k \Omega) = 3.432V
 ```
 ```math
-V1 = (3.432mA) * (1k \Omega) = 3.432V
+V3 = (3.432mA - 0.953mA) * (3k \Omega) = 7.435V
 ```
+```math
+V5 = (3.432mA - 0.661mA) * (5.1k \Omega) = 14.130V
+```
+
+Malla 2:
+```math
+V2 = (0.953mA) * (2k \Omega) = 1.907V
+```
+```math
+V4 = (0.953mA) * (3.9k \Omega) = 3.718V
+```
+```math
+V6 = (0.953mA - 0.661mA) * (6.2k \Omega) = 1.810V
+```
+```math
+V3 = (0.953mA - 3.432mA) * (3k \Omega) = -7.435V
+```
+
+Malla 3:
+```math
+V7 = (0.661mA) * (6.8k \Omega) = 4.498V
+```
+```math
+V8 = (0.661mA) * (8.2k \Omega) = 5.424V
+```
+```math
+V9 = (0.661mA) * (9.1k \Omega) = 6.019V
+```
+```math
+V6 = (0.953mA - 0.661mA) * (6.2k \Omega) = -1.810V
+```
+```math
+V5 = (3.432mA - 0.661mA) * (5.1k \Omega) = -14.130V
+```
+
 ## Cálculo de potencias por elementos resistivos
 Una vez sabiendo puedimos calcular las potencias de la siguiente manera:<br>
 ![image](https://user-images.githubusercontent.com/78441763/217700004-375dc278-ab57-4fad-8211-1af3c121d04b.png)<br>

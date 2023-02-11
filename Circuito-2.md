@@ -27,22 +27,103 @@ Como se puede ver en la siguiente imágen los voltajes de cada uno de los elemnt
 ![image](https://user-images.githubusercontent.com/78441763/217703458-18b4f20c-b077-4891-a8dc-2337e337b8f1.png)
 
 
+<img width="394" alt="image" src="https://user-images.githubusercontent.com/78512829/218266613-5f5e9ef7-5a3d-482c-93fe-bf13e0b54523.png">
+
+<img width="392" alt="image" src="https://user-images.githubusercontent.com/78512829/218266639-09f735a1-01d3-4212-b032-8d6bfe7ec558.png">
+
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/natal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/natal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{text-align:center;
+	border:.5pt solid windowtext;}
+.xl66
+	{mso-number-format:Fixed;
+	text-align:center;
+	border:.5pt solid windowtext;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
 
 
 
+Parámetro | Valor   teórico | Valor   simulado | Valor medido | %Error
+-- | -- | -- | -- | --
+V1 | 3.43 | 3.43 | 3.5 | 1.98
+V2 | 1.91 | 1.91 | 1.9 | -0.37
+V3 | 7.44 | 7.44 | 7.4 | -0.47
+V4 | 3.72 | 3.72 | 3.7 | -0.48
+V5 | 14.13 | 14.1 | 14.2 | 0.50
+V6 | 1.81 | 1.81 | 1.8 | -0.57
+V7 | 4.50 | 4.5 | 4.4 | -2.18
+V8 | 5.42 | 5.42 | 5.3 | -2.29
+V9 | 6.02 | 6.02 | 6.1 | 1.35
+I1 | 3.43 | 3.43 | 3.5 | 1.98
+I2 | 0.95 | 0.95 | 6.4 | 571.56
+I3 | 0.66 | 0.66 | 4.5 | 580.79
+P1 | 11.78 | 11.8 | 12.13 | 2.98
+P2 | 1.82 | 1.82 | 1.85 | 1.83
+P3 | 18.43 | 18.4 | 18.82 | 2.13
+P4 | 3.54 | 3.55 | 3.62 | 2.19
+P5 | 39.15 | 39.2 | 40.09 | 2.40
+P6 | 0.53 | 0.53 | 0.52 | -1.93
+P7 | 2.98 | 2.98 | 2.92 | -1.70
+P8 | 3.59 | 3.59 | 3.53 | -1.50
+P9 | 3.98 | 3.98 | 4.13 | 3.74
 
 
 
+</body>
 
-
-
-
-
-
-
-
-
-
+</html>
 
 
 

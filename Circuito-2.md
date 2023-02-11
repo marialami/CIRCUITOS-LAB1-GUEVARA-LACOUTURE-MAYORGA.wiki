@@ -1,5 +1,8 @@
 # Circuito a analizar
 ![image](https://user-images.githubusercontent.com/78441763/217697491-24503f0a-3e81-4e66-b5b5-6a07430fa501.png)
+<br>
+# Parte 1, Resultados Teóricos
+
 ## Cálculo de corrientes y voltajes
 El método con el que se analizará el circuito es el método de mallas. Se toman las mallas de la siguiente forma: <br>
 ![image](https://user-images.githubusercontent.com/78441763/217697634-4a882bd8-122b-4533-a341-67e7022bad02.png) <br>
@@ -155,195 +158,62 @@ V5 = (3.432mA - 0.661mA) * (5.1k \Omega) = -14.130V
 ```
 
 ## Cálculo de potencias por elementos resistivos
-Una vez sabiendo puedimos calcular las potencias de la siguiente manera:<br>
-![image](https://user-images.githubusercontent.com/78441763/217700004-375dc278-ab57-4fad-8211-1af3c121d04b.png)<br>
+Una vez sabiendo los voltajes, se puede calcular las potencias de la siguiente manera:<br>
+```math
+P = V^{2}/R
+```
+```math
+P1 = (3.432V)^{2}/(1k \Omega)=11.778mW
+```
+```math
+P2 = (1.907V)^{2}/(2k \Omega)=1.818mW
+```
+```math
+P3 = (7.435V)^{2}/(3k \Omega)=18.426mW
+```
+```math
+P4 = (3.718V)^{2}/(3.9k \Omega)=3.544mW
+```
+```math
+P5 = (14.130V)^{2}/(5.1k \Omega)=39.148mW
+```
+```math
+P6 = (1.810V)^{2}/(6.2k \Omega)=0.528mW
+```
+```math
+P7 = (4.498V)^{2}/(6.8k \Omega)=2.975mW
+```
+```math
+P8 = (5.424V)^{2}/(8.2k \Omega)=3.587mW
+```
+```math
+P9 = (6.019V)^{2}/(9.1k \Omega)=3.981mW
+```
+
 ## Cálculo de la potencia suministrada por la fuente de tensión
-Para cacular la potencia suministrada por la fuente de tensión se sumaron todas las potencias de los elementos resistivos para obtener como resultado la potencia de la fuente. Además se calculo el potencia aplicando la formula de P = VI para comprobar la ley de conservación de la energía.<br>
-![image](https://user-images.githubusercontent.com/78441763/217702749-7091ad27-fd5c-4a9f-99b4-5634bcfe934e.png)
+Para calcular la potencia suministrada por la fuente de tensión se sumaron todas las potencias de los elementos resistivos para obtener como resultado la potencia de la fuente. Además se calculo el potencia aplicando la fórmula de P = VI para comprobar la ley de conservación de la energía.<br>
+```math
+P1+P2+P3+P4+P5+P6+P7+P8+P9=0.0858W
+```
+```math
+P=(25V) * (i1) = (25V) * (3.432mA) = 0.0858W
+```
+
 ## Cálculo de de la resistencia total del circuito
-Finalmente se aplico la ecuación R = V^2/P con el fin de calcular la resistenacia total del circuito.<br>
-![image](https://user-images.githubusercontent.com/78441763/217702985-b8fea8f2-c006-4723-b444-de7b3edba457.png)<br>
-# Simulación en proteus
+Finalmente se aplico la ecuación de resistencia igual al voltaje al cuadrado sobre la potencia, con el fin de calcular la resistencia total del circuito.<br>
+```math
+R=(25V)^{2}/0.0858W = 7284.382\Omega
+```
+# Parte 2, Resultados simulados
 ## Corrientes y voltajes para cada uno de los elementos resistivos
 **Voltajes de elementos resistivos**<br>
-Como se puede ver en la siguiente imágen los voltajes de cada uno de los elemntos resistivo corresponden a los voltajes calculados anteriormente<br>
+Como se puede ver en la siguiente imagen los voltajes de cada uno de los elementos resistivos corresponden a los voltajes calculados anteriormente: <br>
 ![image](https://user-images.githubusercontent.com/78441763/217703458-18b4f20c-b077-4891-a8dc-2337e337b8f1.png)
 
-
+**Corrientes de las mallas**<br>
+A continuación, se puede observar la corriente calculada en cada una de las mallas: <br>
 <img width="394" alt="image" src="https://user-images.githubusercontent.com/78512829/218266613-5f5e9ef7-5a3d-482c-93fe-bf13e0b54523.png">
 
+**Potencias de cada uno de los elementos resistivos**<br>
+De acuerdo con la imagen, se observa que los resultados calculados anteriormente de la potencia son correctos: <br>
 <img width="392" alt="image" src="https://user-images.githubusercontent.com/78512829/218266639-09f735a1-01d3-4212-b032-8d6bfe7ec558.png">
-
-
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/natal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/natal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl65
-	{text-align:center;
-	border:.5pt solid windowtext;}
-.xl66
-	{mso-number-format:Fixed;
-	text-align:center;
-	border:.5pt solid windowtext;}
--->
-</style>
-</head>
-
-<body link="#0563C1" vlink="#954F72">
-
-
-
-Parámetro | Valor   teórico | Valor   simulado | Valor medido | %Error
--- | -- | -- | -- | --
-V1 | 3.43 | 3.43 | 3.5 | 1.98
-V2 | 1.91 | 1.91 | 1.9 | -0.37
-V3 | 7.44 | 7.44 | 7.4 | -0.47
-V4 | 3.72 | 3.72 | 3.7 | -0.48
-V5 | 14.13 | 14.1 | 14.2 | 0.50
-V6 | 1.81 | 1.81 | 1.8 | -0.57
-V7 | 4.50 | 4.5 | 4.4 | -2.18
-V8 | 5.42 | 5.42 | 5.3 | -2.29
-V9 | 6.02 | 6.02 | 6.1 | 1.35
-I1 | 3.43 | 3.43 | 3.5 | 1.98
-I2 | 0.95 | 0.95 | 6.4 | 571.56
-I3 | 0.66 | 0.66 | 4.5 | 580.79
-P1 | 11.78 | 11.8 | 12.13 | 2.98
-P2 | 1.82 | 1.82 | 1.85 | 1.83
-P3 | 18.43 | 18.4 | 18.82 | 2.13
-P4 | 3.54 | 3.55 | 3.62 | 2.19
-P5 | 39.15 | 39.2 | 40.09 | 2.40
-P6 | 0.53 | 0.53 | 0.52 | -1.93
-P7 | 2.98 | 2.98 | 2.92 | -1.70
-P8 | 3.59 | 3.59 | 3.53 | -1.50
-P9 | 3.98 | 3.98 | 4.13 | 3.74
-
-
-
-</body>
-
-</html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

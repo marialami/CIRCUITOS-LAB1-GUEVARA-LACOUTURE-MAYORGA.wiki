@@ -11,8 +11,3 @@ Verificar y comprender la relación entre voltaje, corriente, potencia y resiste
 * Medir los valores experimentales de voltaje, corriente, potencia y resistencia de los circuitos utilizando herramientas y equipos de medición
 * Comparar los valores teóricos, simulados y experimentales de voltaje, corriente, potencia y resistencia para verificar la precisión y consistencia de la teoría y la simulación
 * Analizar los resultados para identificar las diferencias entre los valores teóricos, simulados y experimentales.
-
-
-# Marco teorico 
-
-En cada pestaña se podra ver la experimentacion y el analisis 
